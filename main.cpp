@@ -35,16 +35,36 @@ void least_multiple() {
     (void)lcm;
 }
 
+void reverse_digits() {
+    int n = 12345;
+    int reversed = 0;
+    while (n > 0) {
+        reversed = reversed * 10 + (n % 10);
+        n /= 10;
+    }
+    (void)reversed;
+}
+
+void alternate_sum() {
+    int acc = 0;
+    for (int i = 1; i <= 12; ++i) {
+        if (i % 2 == 0) acc += i; else acc -= i;
+    }
+    (void)acc;
+}
+
 extern "C" int verdant_kite();
-extern "C" void verdant_prism();
-extern "C" void lucid_grove();
+extern "C" void clever_thorn();
+extern "C" void prime_willow();
 
 int main() {
     small_factorial();
     center_digit();
     half_value();
     least_multiple();
-    verdant_prism();
-    lucid_grove();
+    reverse_digits();
+    alternate_sum();
+    clever_thorn();
+    prime_willow();
     return verdant_kite();
 }
